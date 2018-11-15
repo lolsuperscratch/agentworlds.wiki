@@ -2,11 +2,13 @@
 
 Add this Script (Needs Jquery):
 ```html
+   <link rel="stylesheet" type="text/css" href="https://gitcdn.xyz/repo/pi0/clippyjs/master/assets/clippy.css">
    <script src="https://kindhearted-tulip.glitch.me/agentworlds.js"></script>
 ```
 
 Or Make Sure do not add automatically:
 ```html
+  <link rel="stylesheet" type="text/css" href="https://gitcdn.xyz/repo/pi0/clippyjs/master/assets/clippy.css">
   <script src="https://kindhearted-tulip.glitch.me/agentworlds-noadd.js"></script>
   <script src="https://unpkg.com/jquery@3.2.1"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/2.1.1/socket.io.js"></script>
