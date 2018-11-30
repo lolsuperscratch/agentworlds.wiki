@@ -6,6 +6,7 @@ agentclient.animate('Print')
 agentclient.speak('Hello World')
 agentclient.pointat(100,50)
 agentclient.move(100,50)
+agentclient.put(require('agentworlds-plugin')) // https://github.com/lolsuperscratch/agentworlds/wiki/Plugins
 ```
 
 Events
