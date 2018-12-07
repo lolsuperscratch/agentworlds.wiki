@@ -32,6 +32,25 @@ and use this code in _agentclient.js_:
 ```js
    var agentclient = AgentWorlds.start('AGENT_NAME','lobby','SERVER')
 ```
+# server status
+If you want to use a server status like travis ci badge,
+Use this in github and anything's you want to use it in below.
+```
+   ![AgentWorlds Server Status](https://kindhearted-tulip.glitch.me/serverstatus/?server=YOUR_SERVER)
+```
+Will look like this:
+
+![AgentWorlds Server Status](https://kindhearted-tulip.glitch.me/serverstatus/?server=https://kindhearted-tulip.glitch.me/)
+
+or you dont need markdown use it as html.
+
+```html
+   <img src="https://kindhearted-tulip.glitch.me/serverstatus/?server=YOUR_SERVER" alt="AgentWorlds Server Status">
+```
+
+If you want be styled, add &style=flat instead
+
+> This will appear red stopped in server status after they are being added first, refresh this page and you will see green running here. if it doesnt appear red stopped it's fine.
 
 # draw.io
 ![](https://i.imgur.com/siGtv3M.png)
